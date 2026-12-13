@@ -123,3 +123,4 @@ Open the Lighting Instrument properties, load the manufacturer photometric file 
 Vectorworks and Spotlight are trademarks of Vectorworks, Inc. Features, interface labels, and system requirements may change across releases; check the vendor documentation for the version you install.
 
 <!-- m:58a15b3a7b -->
+
